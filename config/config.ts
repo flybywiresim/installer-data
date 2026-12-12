@@ -1042,7 +1042,9 @@ const config: Configuration = {
                             releaseModel: {
                                 type: 'CDN',
                             },
-                            description: 'Stable release of the aircraft models, liveries and VMR file.\n\n' +
+                            description:
+                                `<span style="color: rgb(255, 106, 0);">&#9888; Checking for updates? FSLTL has their own installer now.<br />To get the latest version of the base models, <a href="https://fslivetrafficliveries.com/fsltl-installer/" target="_blank" style="color: rgb(255, 106, 0);">download the FSLTL Installer</a></span>\n\n` +
+                                'Stable release of the aircraft models, liveries and VMR file.\n\n' +
                                 'This packages is required to see matched models / liveries if you are using FSLTL Injector, MSFS default live traffic or VATSIM.\n\n' +
                                 'A vmr file is provided in the package for VATSIM client use.',
                         },
@@ -1071,7 +1073,9 @@ const config: Configuration = {
                             releaseModel: {
                                 type: 'fragmenter',
                             },
-                            description: 'FSLTL Traffic Injector for use on stable versions of MSFS 2020/2024.\n\n' +
+                            description:
+                                `<span style="color: rgb(255, 106, 0);">&#9888; Checking for updates? FSLTL has their own installer now.<br />To get the latest version of the traffic injector, <a href="https://fslivetrafficliveries.com/fsltl-installer/" target="_blank" style="color: rgb(255, 106, 0);">download the FSLTL Installer</a></span>\n\n` +
+                                'FSLTL Traffic Injector for use with MSFS 2020/2024.\n\n' +
                                 'Follow the [user guide](https://www.fslivetrafficliveries.com/user-guide/) before use.',
                         },
                     ],
@@ -1107,7 +1111,9 @@ const config: Configuration = {
                             releaseModel: {
                                 type: 'CDN',
                             },
-                            description: 'Stable release of the aircraft models, liveries and VMR file.\n\n' +
+                            description:
+                                `<span style="color: rgb(255, 106, 0);">&#9888; Checking for updates? FSLTL has their own installer now.<br />To get the latest version of the base models, <a href="https://fslivetrafficliveries.com/fsltl-installer/" target="_blank" style="color: rgb(255, 106, 0);">download the FSLTL Installer</a></span>\n\n` +
+                                'Stable release of the aircraft models, liveries and VMR file.\n\n' +
                                 'This packages is required to see matched models / liveries if you are using FSLTL Injector, MSFS default live traffic or VATSIM.\n\n' +
                                 'A vmr file is provided in the package for VATSIM client use.',
                         },
@@ -1136,7 +1142,9 @@ const config: Configuration = {
                             releaseModel: {
                                 type: 'fragmenter',
                             },
-                            description: 'FSLTL Traffic Injector for use on stable versions of MSFS 2020/2024.\n\n' +
+                            description:
+                                `<span style="color: rgb(255, 106, 0);">&#9888; Checking for updates? FSLTL has their own installer now.<br />To get the latest version of the traffic injector, <a href="https://fslivetrafficliveries.com/fsltl-installer/" target="_blank" style="color: rgb(255, 106, 0);">download the FSLTL Installer</a></span>\n\n` +
+                                'FSLTL Traffic Injector for use with MSFS 2020/2024.\n\n' +
                                 'Follow the [user guide](https://www.fslivetrafficliveries.com/user-guide/) before use.',
                         },
                     ],
